@@ -1,0 +1,11 @@
+LIBRARY MANAGEMENT SYSTEM
+
+Book Search Feature
+
+1. Students can search books by title.
+2. Students can search books by author.
+3. Students can search books using ISBN.
+4. Display book availability status.
+5. Display book details including title and author.
+
+Feature developed by the LMS Development Team.
